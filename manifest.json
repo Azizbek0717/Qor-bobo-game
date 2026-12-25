@@ -1,0 +1,19 @@
+{
+  "name": "Yangi Yil Rush 3D",
+  "short_name": "Yangi Yil 3D",
+  "description": "3D qishki Yangi Yil cheksiz yugurish o'yini",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#050d1e",
+  "theme_color": "#061938",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
